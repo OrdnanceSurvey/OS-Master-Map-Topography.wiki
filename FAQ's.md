@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-<details open>
+<details>
 <summary>How can I find out if a certain type of real-world object is represented?
 </summary>
 <br>
@@ -9,7 +9,7 @@ Please see the real-world object catalogue, which lists every type of real-world
 
 <br>
 
-<details open>
+<details>
 <summary>What scale is OS MasterMap Topography Layer data?
 </summary>
 <br>
